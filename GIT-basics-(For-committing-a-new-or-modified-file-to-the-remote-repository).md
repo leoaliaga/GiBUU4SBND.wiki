@@ -1,9 +1,4 @@
-h1. GIT basics
-
-(For committing a new or modified file to the remote repository)
-
-h2. Getting the code from the remote repository:
-
+# Getting the code from the remote repository:
 <pre>
 git clone https://github.com/leoaliaga/GiBUU4SBND GiBUU4SBND
 </pre>
