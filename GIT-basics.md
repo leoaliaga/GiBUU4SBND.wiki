@@ -1,9 +1,11 @@
-# Getting the code from the remote repository:
+(For committing a new or modified file to the remote repository)
+
+## Getting the code from the remote repository:
 <pre>
 git clone https://github.com/leoaliaga/GiBUU4SBND GiBUU4SBND
 </pre>
 
-h2. Local Workflow:
+## Local Workflow:
 
 There are three stages in the local workflow: the working directory, the staging area and the HEAD. 
 
@@ -23,28 +25,28 @@ git rm <file name>
 git commit -m "commit log"
 </pre>
 
-h2. Pushing changes to the remote repository:
+## Pushing changes to the remote repository:
 
 Run:
 <pre>
 git push origin master
 </pre>
 
-h2. Updating:
+## Updating:
 
 If you want to update your local repository:
 <pre>
 git pull
 </pre>
 
-h2. Repository history:
+## Repository history:
 
 You can get the repository history by running:
 <pre>
 git log
 </pre>
 
-h2. Working with branches:
+## Working with branches:
 
 Create and push your branch:
 <pre>
