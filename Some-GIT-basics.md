@@ -11,7 +11,7 @@ There are three stages in the local workflow: the working directory, the staging
 
 * Adding a file from the working directory to the staging area
 <pre>
-git add <file name>
+git add [file name]
 </pre>
 You can add many files or everything (using *)
 
