@@ -17,7 +17,7 @@ You can add many files or everything (using *)
 
 * Removing a file in the staging area
 <pre>
-git rm <file name>
+git rm [file name]
 </pre>
 
 * Committing a new/changed/removed file to the local HEAD:
