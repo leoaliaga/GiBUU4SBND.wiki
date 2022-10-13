@@ -8,7 +8,7 @@ The text below is extremely out of date, and is retained just in case there's a 
 
 {{toc}}
 
-h2. Header Branch (rec.hdr)
+## Header Branch (rec.hdr)
 
 The header branch is called "hdr."  It contains information helpful in identifying the slice and event.
 
