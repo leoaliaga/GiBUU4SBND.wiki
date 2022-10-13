@@ -6,9 +6,10 @@ CAF structure is given by the StandardRecord. The list/definition below is based
 
 The header branch is called "hdr."  It contains information helpful in identifying the slice and event.
 
-|_.Type|_.Variable Name|_.Short description|
+|Type|Variable Name|Short description|
+| ------------- | ------------- |-----|
 |unsigned int   | run      | run number|
 |unsigned int   | subrun   | subrun number|
-|unsigned int   |ntotchan  | Total number of channels in the region of the detector used for analysis by subrun|
+|unsigned int   |ntotchan  | Total number |
 
 ## test Leo
