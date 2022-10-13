@@ -1,4 +1,4 @@
-h1. CAF Tree Structure and Variable Listing
+# CAF Tree Structure and Variable Listing
 
 The StandardRecord structure that makes up CAFs is documented on "the usual NOvA doxygen pages":http://nusoft.fnal.gov/nova/novasoft/doxygen/html/classcaf_1_1StandardRecord.html
 
