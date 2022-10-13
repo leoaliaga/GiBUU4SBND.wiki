@@ -1,6 +1,6 @@
 CAF structure is given by the StandardRecord. The list/definition below is based on SBNDCODE v09_53_02_e20. Any contribution or update to this page is appreciated
 
-# Header Branch (rec.hdr)
+# Reconstruction tree (rec)
 
 The header branch is called "hdr."  It contains information helpful in identifying the slice and event.
 
