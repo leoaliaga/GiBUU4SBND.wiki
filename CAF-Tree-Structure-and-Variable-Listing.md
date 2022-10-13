@@ -1,4 +1,5 @@
-CAF structure is given by the StandardRecord. The list/definition below is based on SBNDCODE v09_53_02. Any contribution or update to this page is appreciated
+CAF structure is given by the StandardRecord. The list/definition below is based on SBNDCODE v09_53_02. 
+Any contribution or update to this page is appreciated
 
 # Reconstruction tree (rec)
 
