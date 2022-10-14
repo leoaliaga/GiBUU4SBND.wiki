@@ -33,8 +33,18 @@ The header branch is called "hdr." It contains information helpful in identifyin
 
 ## Reconstruction branch (rec.reco)
 
+### Tracks (rec.reco.trk)
+
+### Showers (rec.reco.shw)
+
+### Stubs (rec.reco.stub)
+
 ## Truth Branch (rec.mc)
 Slice/Truth Matching
+
+### Neutrino (rec.reco.nu)
+
+### PRTL (rec.reco.prtl)
 
 Truth matching of the slice to a neutrino interaction. 
 
