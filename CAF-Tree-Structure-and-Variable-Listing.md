@@ -34,21 +34,25 @@ The header branch is called "hdr." It contains information helpful in identifyin
 ## Reconstruction branch (rec.reco)
 
 ### Tracks (rec.reco.trk)
-| | producer  | |
-| | npts | |
-| | len | |
-| |costh | |
-| | phi | |
-| | dir.[x,y,z]| |
-| | dir_end.[x,y,z] | |
-| | start.[x,y,z] | |
-| | end.[x,y,z] | |
-| | ID | |
-| | chi2pid| |
-| | calo | |
-| | bestplane | |
+|Type|Variable Name|Short description|
+| ------------- | --------------- |-----|
+|               | producer  | |
+|               | npts | |
+|               | len | |
+|               |costh | |
+|               | phi | |
+|               | dir.[x,y,z]| |
+|               | dir_end.[x,y,z] | |
+|               | start.[x,y,z] | |
+|               | end.[x,y,z] | |
+|               | ID | |
+|               | chi2pid| |
+|               | calo | |
+|               | bestplane | |
 
 #### MCS (rec.reco.trk.mcs)
+|Type|Variable Name|Short description|
+| - | --------------- |-----|
 | |fwdP_[muon,pion,kaon,proton] | |
 | |fwdP_err_[muon, pion,kaon,proton] | |
 | |bwdP_[muon, pion,kaon,proton] | |
@@ -56,9 +60,13 @@ The header branch is called "hdr." It contains information helpful in identifyin
 | |is_bwd_[muon, pion,kaon,proton] | |
 
 #### Range (rec.reco.trk.rangeP)
+|Type|Variable Name|Short description|
+| ------------- | --------------- |-----|
 | |rangeP_[muon,pion,proton] | |
 
 #### Truth (rec.reco.trk.truth)
+|Type|Variable Name|Short description|
+| ------------- | --------------- |-----|
 | | visEintrk| |
 | | eff| |
 | | eff_cryo| |
