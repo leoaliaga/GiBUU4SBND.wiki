@@ -31,8 +31,23 @@ The header branch is called "hdr." It contains information helpful in identifyin
 |    |  nnumiinfo | |
 |    |  husk  | | 
 
-## Reconstructed variables (reco)
+## Reconstruction branch (rec.reco)
 
+## Truth Branch (rec.mc)
+Slice/Truth Matching
+
+Truth matching of the slice to a neutrino interaction. 
+
+## Slice Branch (rec.slc)
+The slice branch stores variables resulting from the slicer module. 
+
+## Fake reco Branch (rec.fake_reco)
+
+## True particles Branch (rec.true_particles)
+
+## Hits on the Cosmic Ray Tagger branch (rec.crt_tracks)
+
+## Tracks in the Cosmic Ray Tagger Branch (rec.)
 
 # Metadata directory 
   It contains the metadata tree with ARTDAQ info
