@@ -12,24 +12,24 @@ It has reconstructed objects
 The header branch is called "hdr." It contains information helpful in identifying the slice and event.
  
 |Type|Variable Name|Short description|
-| ------------- | ------------- |-----|
-|unsigned int   | run      | run number|
-|unsigned int   | subrun   | subrun number|
-|unsigned int   | evt      | ART event number |
-|unsigned short |subevt    | slice number within spill |
-|bool           |ismc      | data or MC?  True if MC|
-|    |  fno | |
-|    |  ngenevt  | |
-| double   |  pot | Number of protons on target|
-|    | mctype  | |
-|    |  det | |
-|    |  first_in_subrun | |
-|    |  first_in_file | |
-|    |  proc  | | 
-|    |  cluster | |
-|    |  nbnbinfo | |
-|    |  nnumiinfo | |
-|    |  husk  | | 
+| ------------- | --------------- |-----|
+|unsigned int   | run             | run number|
+|unsigned int   | subrun          | subrun number|
+|unsigned int   | evt             | ART event number |
+|unsigned short | subevt          | slice number within spill |
+|bool           | ismc            | data or MC?  True if MC|
+|unsigned int   | fno             | |
+|unsigned int   | ngenevt         |  |
+|float          | pot             | Number of protons on target|
+|int            | mctype          | |
+|int            | det             | |
+|bool           | first_in_subrun | |
+|bool           | first_in_file   | |
+|int            | proc            | | 
+|int            | cluster         | |
+|long int       | nbnbinfo        | |
+|int            | nnumiinfo       | |
+|long int       | husk            | | 
 
 ## Reconstruction branch (rec.reco)
 
