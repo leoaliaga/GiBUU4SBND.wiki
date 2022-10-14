@@ -4,11 +4,11 @@ Any contribution or update to this page is appreciated
 # TotalPOT
 Exposure to the beam in units of Protons on Target (POT). 
 
-#Reconstruction tree (recTree: rec)
+# Reconstruction tree (recTree: rec)
 
 It has reconstructed objects
 
-##Header Branch (rec.hdr)
+## Header Branch (rec.hdr)
 The header branch is called "hdr." It contains information helpful in identifying the slice and event.
  
 |Type|Variable Name|Short description|
@@ -30,6 +30,9 @@ The header branch is called "hdr." It contains information helpful in identifyin
 |    |  nbnbinfo | |
 |    |  nnumiinfo | |
 |    |  husk  | | 
+
+## Reconstructed variables (reco)
+
 
 # Metadata directory 
   It contains the metadata tree with ARTDAQ info
